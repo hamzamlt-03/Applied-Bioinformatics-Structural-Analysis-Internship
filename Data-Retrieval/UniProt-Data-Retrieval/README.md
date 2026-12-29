@@ -1,1 +1,14 @@
 # UniProt Data Retrieval
+
+Reviewed protein knowledgebase entries retrieved from **UniProtKB/Swiss-Prot**. Each accession folder contains the FASTA sequence, flat-file text record (`.txt`), XML record (`.xml`), and a structured metadata summary.
+
+## Entries
+
+| Accession | Entry Name | Protein / Gene | Organism | Length | Files |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [`P37840`](P37840/) | `SYUA_HUMAN` | Alpha-synuclein (*SNCA*) | *Homo sapiens* | 140 aa | `.fasta`, `.txt`, `.xml`, `README.md` |
+
+## Downstream Applications
+- Functional annotation and curated domain/feature lookup
+- Cross-database mapping to NCBI and PDB entries
+- Sequence analysis, alignment, and structural bioinformatics workflows
