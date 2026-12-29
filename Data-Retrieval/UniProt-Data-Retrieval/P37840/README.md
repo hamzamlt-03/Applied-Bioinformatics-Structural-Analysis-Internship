@@ -15,3 +15,4 @@ Reviewed canonical UniProtKB/Swiss-Prot entry for human alpha-synuclein. It regu
 
 ## Files
 - `SNCA_P37840.fasta`: UniProt FASTA amino acid sequence
+- `P37840.txt`: Full UniProtKB flat-file text record
