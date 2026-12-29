@@ -1,2 +1,44 @@
 # Applied-Bioinformatics-Structural-Analysis-Internship
-Practical Bioinformatics and Structural Analysis portfolio from the BioCode Innovators Internship, covering Biological Data retrieval (NCBI, UniProt, PDB), Sequence Analysis, BLAST alignment, Protein structure prediction, validation, and refinement.
+
+Practical Structural Bioinformatics Workflow integrating sequence analysis, Protein structure prediction, refinement, and validation using computational biology tools.
+
+**BioCode Innovators | Applied Bioinformatics & Structural Analysis Internship Program**
+
+## Overview
+
+This repository contains a complete practical workflow for structural bioinformatics analysis, integrating sequence retrieval, sequence analysis, multiple sequence alignment, phylogenetic analysis, protein characterization, structure prediction, refinement, validation, and functional interpretation using widely used bioinformatics tools and databases.
+
+The project is designed as a hands-on implementation of computational structural biology concepts and focuses on practical analysis workflows completed during the two-month internship led by Abeera Iftikhar (Founder & Lead Instructor, BioCode Innovators).
+
+## Objectives
+
+- Retrieve biological nucleotide, protein, and structural data from public databases (NCBI, UniProt, and PDB).
+- Perform sequence similarity searching and multiple sequence alignment using BLAST and ClustalW.
+- Construct and visualize phylogenetic trees using MEGA and iTOL.
+- Analyze protein physicochemical properties using ExPASy ProtParam.
+- Visualize 3D protein structures using PyMOL.
+- Predict, refine, and validate protein structures using GalaxyRefine, ERRAT, PROCHECK, and Ramachandran Plot.
+- Interpret structural and functional relationships and document reproducible workflows.
+
+## Workflow
+
+```text
+Sequence Retrieval (NCBI, UniProt, PDB)
+          ↓
+    BLAST Analysis
+          ↓
+Multiple Sequence Alignment (ClustalW, MEGA)
+          ↓
+Phylogenetic Analysis & Visualization (MEGA, iTOL)
+          ↓
+Domain, Motif & Physicochemical Analysis (ExPASy ProtParam)
+          ↓
+Secondary Structure Prediction
+          ↓
+Tertiary Structure Prediction
+          ↓
+Structure Refinement (GalaxyRefine)
+          ↓
+Structure Validation (ERRAT, PROCHECK, Ramachandran Plot)
+          ↓
+Structure Visualization & Functional Interpretation (PyMOL)
