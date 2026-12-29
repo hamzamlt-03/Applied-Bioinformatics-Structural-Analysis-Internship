@@ -19,6 +19,13 @@ Cryo-EM structure of human alpha-synuclein fibril polymorph 2a, providing high-r
 - `6SSX.cif`: mmCIF structure file
 - `6SSX.fasta`: PDB FASTA amino acid sequence
 - `6SSX_structure.jpeg`: 3D Cryo-EM structure visualization (RCSB PDB viewer)
+- `6SSX_Full_Validation.pdf`: Full wwPDB EM validation report (EMD-10307)
+
+## Validation Highlights (`6SSX_Full_Validation.pdf`)
+- **Clashscore:** 6
+- **Ramachandran outliers:** 0
+- **Sidechain outliers:** 4.3%
+- **Q-score:** 0.551
 
 ## Structure Visualization
 <img src="6SSX_structure.jpeg" alt="6SSX Alpha-Synuclein Fibril Structure" width="600">
