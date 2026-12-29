@@ -43,15 +43,20 @@ Structure Validation (ERRAT, PROCHECK, Ramachandran Plot)
           ↓
 Structure Visualization & Functional Interpretation (PyMOL)
 
-## The Practical Workflow
+## 🧬 THE PRACTICAL WORKFLOW :
 
-| Stage | Workflow Step | Details & Tools |
-| :---: | :--- | :--- |
-| **01** | Sequence Retrieval | NCBI & UniProt navigation, PDB |
-| **02** | Homology Search | Advanced BLASTp techniques |
-| **03** | Multiple Sequence Alignment (MSA) | Clustal Omega & MEGA |
-| **04** | Secondary Structure Prediction | PSIPRED mapping |
-| **05** | Tertiary Structure Modeling | I-TASSER |
-| **06** | Structure Refinement | Minimizing energy with GalaxyRefine |
-| **07** | Structure Validation | Mastering SAVES v6.0 (PROCHECK, ERRAT, Verify3D) |
-| **08** | Functional Insights | 3D visualization using PyMOL |
+1️⃣ Sequence Retrieval - NCBI, UniProt & RCSB PDB navigation
+
+2️⃣ Homology Search - Advanced BLASTp sequence similarity analysis
+
+3️⃣ Multiple Sequence Alignment (MSA) - Clustal Omega & MEGA
+
+4️⃣ Secondary Structure Prediction - PSIPRED structural mapping
+
+5️⃣ Tertiary Structure Modeling - I-TASSER 3D modeling
+
+6️⃣ Structure Refinement - Energy minimization with GalaxyRefine
+
+7️⃣ Structure Validation - Quality assessment with SAVES v6.0 (PROCHECK, ERRAT, Verify3D)
+
+8️⃣ Functional Insights - 3D structural visualization using PyMOL
