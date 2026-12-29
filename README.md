@@ -45,11 +45,13 @@ Structure Visualization & Functional Interpretation (PyMOL)
 
 ## The Practical Workflow
 
-1. **Sequence Retrieval:** NCBI, UniProt, and RCSB PDB navigation
-2. **Homology Search:** Advanced BLASTp techniques
-3. **Multiple Sequence Alignment (MSA):** Clustal Omega and MEGA
-4. **Secondary Structure Prediction:** PSIPRED mapping
-5. **Tertiary Structure Modeling:** I-TASSER
-6. **Structure Refinement:** Energy minimization with GalaxyRefine
-7. **Structure Validation:** SAVES v6.0 (PROCHECK, ERRAT, Verify3D)
-8. **Functional Insights:** 3D visualization using PyMOL
+| Stage | Analysis Step | Primary Tools & Databases |
+| :---: | :--- | :--- |
+| **01** | Sequence & Structure Retrieval | NCBI (Nucleotide & Protein), UniProtKB, RCSB PDB |
+| **02** | Homology Search | BLASTp |
+| **03** | Multiple Sequence Alignment (MSA) | Clustal Omega, MEGA |
+| **04** | Secondary Structure Prediction | PSIPRED |
+| **05** | Tertiary Structure Modeling | I-TASSER |
+| **06** | Structure Refinement | GalaxyRefine |
+| **07** | Structure Validation | SAVES v6.0 (PROCHECK, ERRAT, Verify3D) |
+| **08** | Functional Insights & 3D Visualization | PyMOL |
