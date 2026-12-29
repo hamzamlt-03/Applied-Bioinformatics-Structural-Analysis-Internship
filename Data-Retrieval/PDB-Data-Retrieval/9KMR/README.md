@@ -31,4 +31,4 @@ Cryo-EM structure (2.98 Å) of the human Hsp90-PINK1 complex (`EMD-62442`), show
 - `9KMR.cif`: Macromolecular Crystallographic Information File (mmCIF)
 - `9KMR.fasta`: Protein sequences in FASTA format
 - `9KMR.jpeg`: 3D cartoon structure visualization from RCSB PDB
-- `9kmr_Full_Validation.pdf`: Full wwPDB EM structure validation report
+- `9KMR_Full_Validation.pdf`: Full wwPDB EM structure validation report
