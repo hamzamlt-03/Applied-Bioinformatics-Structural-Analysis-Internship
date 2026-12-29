@@ -41,8 +41,7 @@ Structure Refinement (GalaxyRefine)
           ↓
 Structure Validation (ERRAT, PROCHECK, Ramachandran Plot)
           ↓
-Structure Visualization & Functional Interpretation (PyMOL)
-'''
+Structure Visualization & Functional Interpretation (PyMOL)'''
 
 ## 🧬 THE PRACTICAL WORKFLOW :
 
