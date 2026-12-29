@@ -1,47 +1,48 @@
 # Applied-Bioinformatics-Structural-Analysis-Internship
 
-Practical Structural Bioinformatics Workflow integrating Sequence Analysis, Protein Structure Prediction, Refinement, and Validation using Computational Biology tools.
+Practical structural bioinformatics workflow integrating sequence retrieval, sequence analysis, protein structure prediction, refinement, and validation using computational biology tools.
 
-**BioCode Innovators | Applied Bioinformatics & Structural Analysis Internship Program**
+**BioCode Innovators | Structural Bioinformatics Practical Series Internship Program**
 
 ## Overview
 
-This repository contains a complete practical workflow for structural bioinformatics analysis, integrating sequence retrieval, sequence analysis, multiple sequence alignment, phylogenetic analysis, protein characterization, structure prediction, refinement, validation, and functional interpretation using widely used bioinformatics tools and databases.
+This repository contains a complete practical workflow for structural bioinformatics analysis, integrating sequence retrieval, sequence analysis, protein structure prediction, refinement, validation, and functional interpretation using widely used bioinformatics tools and databases.
 
-The project is designed as a hands-on implementation of computational structural biology concepts and focuses on practical analysis workflows completed during the two-month internship led by Abeera Iftikhar (Founder & Lead Instructor, BioCode Innovators).
+The project is designed as a hands-on implementation of computational structural biology concepts and focuses entirely on practical analysis workflows.
 
 ## Objectives
 
-- Retrieve biological nucleotide, protein, and structural data from public databases (NCBI, UniProt, and PDB).
-- Perform sequence similarity searching and multiple sequence alignment using BLAST and ClustalW.
-- Construct and visualize phylogenetic trees using MEGA and iTOL.
-- Analyze protein physicochemical properties using ExPASy ProtParam.
-- Visualize 3D protein structures using PyMOL.
-- Predict, refine, and validate protein structures using GalaxyRefine, ERRAT, PROCHECK, and Ramachandran Plot.
-- Interpret structural and functional relationships and document reproducible workflows.
+- Retrieve biological sequences and structures from public databases
+- Perform sequence similarity analysis using BLAST
+- Conduct multiple sequence alignment (MSA)
+- Analyze conserved domains and motifs
+- Predict protein secondary and tertiary structures
+- Refine and validate predicted protein models
+- Interpret structural and functional relationships
 
 ## Workflow
 
 ```text
 Sequence Retrieval (NCBI, UniProt, PDB)
-          ↓
-    BLAST Analysis
-          ↓
+        ↓
+   BLAST Analysis
+        ↓
 Multiple Sequence Alignment (ClustalW, MEGA)
-          ↓
+        ↓
 Phylogenetic Analysis & Visualization (MEGA, iTOL)
-          ↓
+        ↓
 Domain, Motif & Physicochemical Analysis (ExPASy ProtParam)
-          ↓
+        ↓
 Secondary Structure Prediction
-          ↓
+        ↓
 Tertiary Structure Prediction
-          ↓
+        ↓
 Structure Refinement (GalaxyRefine)
-          ↓
+        ↓
 Structure Validation (ERRAT, PROCHECK, Ramachandran Plot)
-          ↓
-Structure Visualization & Functional Interpretation (PyMOL)'''
+        ↓
+Structure Visualization & Functional Interpretation (PyMOL)
+```
 
 ## 🧬 THE PRACTICAL WORKFLOW :
 
@@ -60,3 +61,9 @@ Structure Visualization & Functional Interpretation (PyMOL)'''
 7️⃣ Structure Validation - Quality assessment with SAVES v6.0 (PROCHECK, ERRAT, Verify3D)
 
 8️⃣ Functional Insights - 3D structural visualization using PyMOL
+
+## Repository Structure
+
+- [`Data-Retrieval/`](Data-Retrieval/): Curated biological sequence, structure, and annotation datasets retrieved from NCBI (Nucleotide and Protein), RCSB PDB, and UniProtKB/Swiss-Prot.
+
+Additional analysis modules will be added here as the internship progresses.
