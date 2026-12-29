@@ -1,6 +1,6 @@
 # Applied-Bioinformatics-Structural-Analysis-Internship
 
-Practical Structural Bioinformatics Workflow integrating sequence analysis, Protein structure prediction, refinement, and validation using computational biology tools.
+Practical Structural Bioinformatics Workflow integrating Sequence Analysis, Protein Structure Prediction, Refinement, and Validation using Computational Biology tools.
 
 **BioCode Innovators | Applied Bioinformatics & Structural Analysis Internship Program**
 
