@@ -13,7 +13,10 @@
 
 ## Summary
 Cryo-EM structure of human alpha-synuclein fibril polymorph 2a, providing high-resolution atomic insight into the filamentous assembly of *SNCA* associated with Parkinson disease and related synucleinopathies.
-
 ## Files
 - `6SSX.pdb`: Protein Data Bank coordinate file
 - `6SSX.cif`: mmCIF structure file
+- `6SSX_structure.jpg`: 3D Cryo-EM structure visualization (RCSB PDB viewer)
+
+## Structure Visualization
+[6SSX_structure.jpg]
