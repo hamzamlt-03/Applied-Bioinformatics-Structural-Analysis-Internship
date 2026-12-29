@@ -1,1 +1,14 @@
 # PDB Data Retrieval
+
+Experimentally determined 3D protein structure entries retrieved from the **RCSB Protein Data Bank (PDB)**. Each PDB ID folder includes coordinate files (`.pdb`, `.cif`), the FASTA sequence, a 3D visualization screenshot, and the full wwPDB validation report.
+
+## Entries
+
+| PDB ID | Molecule | Method | Resolution | Files |
+| :--- | :--- | :--- | :--- | :--- |
+| [`6SSX`](6SSX/) | Alpha-synuclein fibril polymorph 2a (*SNCA*) | Cryo-EM | 2.98 Å | `.pdb`, `.cif`, `.fasta`, `.jpeg`, validation `.pdf`, `README.md` |
+
+## Downstream Applications
+- 3D structure visualization and inspection (PyMOL / RCSB PDB viewer)
+- Geometry and model quality assessment (validation report, Ramachandran plot)
+- Structure refinement and functional interpretation
