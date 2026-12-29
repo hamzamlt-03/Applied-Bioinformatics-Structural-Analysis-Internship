@@ -42,3 +42,14 @@ Structure Refinement (GalaxyRefine)
 Structure Validation (ERRAT, PROCHECK, Ramachandran Plot)
           ↓
 Structure Visualization & Functional Interpretation (PyMOL)
+
+## The Practical Workflow
+
+1. **Sequence Retrieval:** NCBI, UniProt, and RCSB PDB navigation
+2. **Homology Search:** Advanced BLASTp techniques
+3. **Multiple Sequence Alignment (MSA):** Clustal Omega and MEGA
+4. **Secondary Structure Prediction:** PSIPRED mapping
+5. **Tertiary Structure Modeling:** I-TASSER
+6. **Structure Refinement:** Energy minimization with GalaxyRefine
+7. **Structure Validation:** SAVES v6.0 (PROCHECK, ERRAT, Verify3D)
+8. **Functional Insights:** 3D visualization using PyMOL
