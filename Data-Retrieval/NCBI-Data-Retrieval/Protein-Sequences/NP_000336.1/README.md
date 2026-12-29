@@ -14,5 +14,5 @@
 Alpha-synuclein is a member of the synuclein family alongside beta- and gamma-synuclein. Expressed abundantly in the brain, it helps integrate presynaptic signaling and membrane trafficking. Defects in *SNCA* are implicated in the pathogenesis of Parkinson disease.
 
 ## Files
-- `SNCA_NP_000336.1.fasta`: FASTA amino acid sequence
-- `SNCA_NP_000336.1.gp`: Full GenPept record
+- `NP_000336.1.fasta`: FASTA amino acid sequence
+- `NP_000336.1.gp`: Full GenPept record
