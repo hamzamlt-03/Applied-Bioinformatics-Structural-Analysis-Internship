@@ -18,6 +18,8 @@ High-resolution (1.10 Å) X-ray crystal structure of human DJ-1 (`PARK7`), a red
 <img src="1P5F.jpeg" alt="1P5F Human DJ-1 Structure" width="600">
 
 ## Files
+- `1P5F.pdb`: 3D atomic coordinates in PDB format
 - `1P5F.cif`: Macromolecular Crystallographic Information File (mmCIF)
 - `1P5F.fasta`: Protein sequence for Chain A in FASTA format (189 aa)
 - `1P5F.jpeg`: 3D cartoon structure visualization from RCSB PDB
+- `1P5F_Full_Validation.pdf`: wwPDB full structure validation report
