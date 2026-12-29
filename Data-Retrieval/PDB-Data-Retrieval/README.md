@@ -7,6 +7,7 @@ Experimentally determined 3D protein structure entries retrieved from the **RCSB
 | PDB ID | Molecule | Method | Resolution | Files |
 | :--- | :--- | :--- | :--- | :--- |
 | [`6SSX`](6SSX/) | Alpha-synuclein fibril polymorph 2a (*SNCA*) | Cryo-EM | 2.98 Å | `.pdb`, `.cif`, `.fasta`, `.jpeg`, validation `.pdf`, `README.md` |
+| [`1P5F`](1P5F/) | Human DJ-1 (*PARK7*) | X-ray Diffraction | 1.10 Å | `.pdb`, `.cif`, `.fasta`, `.jpeg`, validation `.pdf`, `README.md` |
 
 ## Downstream Applications
 - 3D structure visualization and inspection (PyMOL / RCSB PDB viewer)
