@@ -29,4 +29,4 @@ High-resolution (1.79 Å) X-ray crystal structure of human parkin (UblR0RBR cons
 - `5C1Z.cif`: Macromolecular Crystallographic Information File (mmCIF)
 - `5C1Z.fasta`: Protein sequence for Chains A and B in FASTA format
 - `5C1Z.jpeg`: 3D cartoon structure visualization from RCSB PDB
-- `5c1z_Full_Validation.pdf`: Full wwPDB X-ray structure validation report
+- `5C1Z_Full_Validation.pdf`: Full wwPDB X-ray structure validation report
